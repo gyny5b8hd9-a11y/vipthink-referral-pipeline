@@ -1,0 +1,8 @@
+# .gitignore
+.workbuddy/
+__pycache__/
+*.pyc
+.DS_Store
+*.xlsx
+*.zip
+tmp_body.json
